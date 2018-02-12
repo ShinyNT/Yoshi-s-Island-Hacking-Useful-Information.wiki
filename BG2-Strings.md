@@ -4,7 +4,7 @@ BG2 Image: 00
 
 BG2 Palettes: 20, 21
 
-***Header Animation Required: 0E, 11, 13 or 14***
+***Palette Animation Required: 0E, 11, 13 or 14***
 
 ![](http://mattrizzle.caffie.net/smw2/bgpals/bg00_pals2021.png)
 ***
@@ -102,7 +102,7 @@ BG2 Object Palette: 28
 
 ![](http://mattrizzle.caffie.net/smw2/bgpals/bg0D_pal28.png)
 
-Make sure you don't use any special animations in a level using this background, or garbage will be among the stars.
+Incompatible with animations because garbage will be among the stars when used.
 ***
 BG2 Image: 0E
 
@@ -192,8 +192,4 @@ BG2 Palette: 1F
 
 ![](http://mattrizzle.caffie.net/smw2/bgpals/bg1F_pal1F.png)
 
-It seems like there should be a palette for when the lights come on, but I haven't found a value.
-
-©2009, 2011, 2012 Mattrizzle
-
-Ported to GitHub Wiki by Shiny Ninetales
+Palette for when the lights come on still unknown.
