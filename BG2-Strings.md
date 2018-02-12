@@ -4,7 +4,7 @@ BG2 Image: 00
 
 BG2 Palettes: 20, 21
 
-**Animation Required: E, 11, 13 or 14**
+***Header Animation Required: 0E, 11, 13 or 14***
 
 ![](http://mattrizzle.caffie.net/smw2/bgpals/bg00_pals2021.png)
 ***
@@ -49,6 +49,8 @@ This background is unused and has parallax effects.
 BG2 Image: 06
 
 BG2 Object Palette: 06
+
+***Palette Animation Required: 03***
 
 ![](http://mattrizzle.caffie.net/smw2/bgpals/bg06_pal06.png)
 ***
