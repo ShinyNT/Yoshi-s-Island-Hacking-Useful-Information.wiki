@@ -43,8 +43,6 @@ BG2 Image: 05
 BG2 Object Palette: 05
 
 ![](http://mattrizzle.caffie.net/board_stuff/smw2_beta/bg05_pal05.png)
-
-This background is unused and has parallax effects.
 ***
 BG2 Image: 06
 
@@ -72,11 +70,13 @@ BG2 Palettes: 09, 10, 2C, 2D
 
 ![](http://mattrizzle.caffie.net/smw2/bgpals/bg0910_pals09102C2D.png)
 
-Images 09 and 10 are identical, and the same goes for the palettes that match these values. Palette 2D is unused.
+Images 09 and 10 are identical, and the same goes for the palettes that match these values.
 ***
 BG2 Image: 0A
 
 BG2 Palettes: 0A, 30
+
+***Palette Animation Required: 04***
 
 ![](http://mattrizzle.caffie.net/smw2/bgpals/bg0A_pals0A30.png)
 ***
@@ -85,16 +85,12 @@ BG2 Image: 0B
 BG2 Object Palette: 0B, 31
 
 ![](http://mattrizzle.caffie.net/smw2/bgpals/bg0B_pals0B31.png)
-
-Palette 0B is unused.
 ***
 BG2 Image: 0C
 
 BG2 Object Palette: 0C
 
 ![](http://mattrizzle.caffie.net/smw2/bgpals/bg0C_pal0C.png)
-
-This background is unused.
 ***
 BG2 Image: 0D
 
@@ -109,8 +105,6 @@ BG2 Image: 0E
 BG2 Palettes: 0E, 1E, 2E
 
 ![](http://mattrizzle.caffie.net/smw2/bgpals/bg0E_pals0E1E2E.png)
-
-Palette 1E is unused.
 ***
 BG2 Image: 0F
 
@@ -123,8 +117,6 @@ BG2 Image: 12
 BG2 Object Palette: 12, 28, 29, 2A
 
 ![](http://mattrizzle.caffie.net/smw2/bgpals/bg12_pals1228292A.png)
-
-Palette 2A is unused.
 ***
 BG2 Image: 13
 
@@ -177,8 +169,6 @@ BG2 Image: 1D
 BG2 Palettes: 1B, 22, 27
 
 ![](http://mattrizzle.caffie.net/smw2/bgpals/bg1D_pals1B2227.png)
-
-Palette 27 is unused.
 ***
 BG2 Image: 1E
 
@@ -192,4 +182,4 @@ BG2 Palette: 1F
 
 ![](http://mattrizzle.caffie.net/smw2/bgpals/bg1F_pal1F.png)
 
-Palette for when the lights come on still unknown.
+Palette for when the lights come on still unknown (probably only triggereable with Baby Bowser)
