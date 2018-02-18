@@ -34,6 +34,8 @@ Header Animation: 03, 11
 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/04clouds.png?raw=true)
 
 Additional Notes: recommended Vertical and Horizontal BG3 scrolling rates below 75%
+
+[Back to top](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Strings-for-GoldenEgg#layer-3-backgrounds)
 ***
 ### Shine
 
@@ -46,6 +48,8 @@ BG3 Palette: 03
 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/0Cshine.png?raw=true)
 
 Additional Notes: ONLY works on Level Mode 06 (seems to work on 0F though, need testing)
+
+[Back to top](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Strings-for-GoldenEgg#layer-3-backgrounds)
 ***
 
 # ![](https://cdn.discordapp.com/emojis/233309406643748864.png?v=1) THIS IS STILL WIP PLEASE UNDERSTAND ![](https://cdn.discordapp.com/emojis/233309406643748864.png?v=1)
