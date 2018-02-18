@@ -9,7 +9,7 @@ This page will help you to check which settings are needed to make layer 3 work 
 
 This type of layer 3 is commonly used for complement the Layer 2 background, for acting as an own background or for miscelaneous decorations (mist, for example)
 
-# Water of Pond
+### Water of Pond
 
 BG3 Tileset: 01
 
@@ -20,3 +20,32 @@ Header Animation: 01
 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/01waterofpond.png?raw=true)
 
 Additional Notes: Vertical BG3 scrolling rate must be Constant (settings 01, 02, 08, 0B and 0D)
+
+[Back to top](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Strings-for-GoldenEgg#layer-3-backgrounds)
+***
+### Animated Clouds
+
+BG3 Tileset: 04
+
+BG3 Palette: 06 (Blue), 2E (Pink)
+
+Header Animation: 03, 11
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/04clouds.png?raw=true)
+
+Additional Notes: recommended Vertical and Horizontal BG3 scrolling rates below 75%
+***
+### Shine
+
+BG3 Tileset: 03
+
+BG3 Palette: 03
+
+***Palette Animation: 02, 13, 14***
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/0Cshine.png?raw=true)
+
+Additional Notes: ONLY works on Level Mode 06 (seems to work on 0F though, need testing)
+***
+
+# ![](https://cdn.discordapp.com/emojis/233309406643748864.png?v=1) THIS IS STILL WIP PLEASE UNDERSTAND ![](https://cdn.discordapp.com/emojis/233309406643748864.png?v=1)
