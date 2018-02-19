@@ -45,8 +45,7 @@ Setting | Value(s)
 --- | :---:
 BG3 Tileset | A
 BG3 Palette | 1 (Green), 31 (Pink)
-
-Additional Notes: ONLY works with BG Scrolling Rate Setting 3
+BG Scrolling Rate | 3
 
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Strings-for-GoldenEgg#layer-3-backgrounds)
 ***
@@ -60,7 +59,7 @@ BG3 Tileset | C
 BG3 Palette | C
 Palette Animation | 2, 13, 14
 
-Additional Notes: ONLY works on Level Mode 6 (seems to work on F though, need testing)
+Additional Notes: ONLY works on Level Mode 6 (_might_ work on F though, need testing)
 
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Strings-for-GoldenEgg#layer-3-backgrounds)
 ***
@@ -73,8 +72,7 @@ Setting | Value(s)
 BG3 Tileset | D
 BG3 Palette | 0 (Blue), 23/25 (Pink)
 Header Animation | Any with BG3:None
-
-Additional Notes: BG Scrolling Rate Setting should be 0 or 9
+BG Scrolling Rate | 0, 9
 
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Strings-for-GoldenEgg#layer-3-backgrounds)
 ***
@@ -122,8 +120,69 @@ Setting | Value(s)
 BG3 Tileset | 13
 BG3 Palette | F (Blue), 2F (Green), 28 (Brown), 29 (Light Blue)
 Header Animation | 5
+BG Scrolling Rate | 3
 
-Additional Notes: BG Scrolling Rate Setting should be 3, ONLY works properly in Level Mode 0 and 5 (might work with 1). Tileset 1D is the same as this but with higher tides, sadly it's unusable because there aren't proper settings to get it scroll correctly.
+Additional Notes: ONLY works properly in Level Mode 0 and 5 (_might_ work with 1). Tileset 1D is the same as this but with higher tides, sadly it's unusable because there aren't proper settings to get it scroll correctly.
+
+[_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Strings-for-GoldenEgg#layer-3-backgrounds)
+***
+### Jungle
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/14jungle.png?raw=true)
+
+Setting | Value(s)
+--- | :---:
+BG3 Tileset | 14
+BG3 Palette | 8
+Header Animation | Any with BG3:None
+BG Scrolling Rate | 6
+
+Additional Notes: The level SHOULDN'T be able to scroll horizontally when you use this because weird graphical glitches happen (and they always end with Yoshi being killed on invisible lava)
+
+[_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Strings-for-GoldenEgg#layer-3-backgrounds)
+***
+### Cave Crystals
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/15cave.png?raw=true)
+
+Setting | Value(s)
+--- | :---:
+BG3 Tileset | 15
+BG3 Palette | D (Normal), 15 (Purple), 16 (Dark Green)
+Palette Animation | 5 (Optional)
+
+Additional Notes: If using Palette Animation 5, you should set a Cave tileset for BG1 (0 or 8) and [Cave Crystals for BG2](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG2-Strings-for-GoldenEgg#cave-crystals), because the palette settings are merged on the animation slot.
+
+[_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Strings-for-GoldenEgg#layer-3-backgrounds)
+***
+### Castle & Torches
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/18castletorches.png?raw=true)
+
+Setting | Value(s)
+--- | :---:
+BG3 Tileset | 18
+BG3 Palette | 11 (Orange), 26 (Gray), 27 (Dark)
+Palette Animation | 9
+Header Animation | 6, D, E(*)
+
+Additional Notes: Works best with BG Scrolling Rate Setting 1. When used with Header Animation E clouds and torches animates faster.
+
+[_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Strings-for-GoldenEgg#layer-3-backgrounds)
+***
+### Snowstorm
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/19snowstorm.png?raw=true)
+
+Setting | _Constant Snowstorm_ | _Outgoing Snowstorm_ | _Incoming Snowstorm_
+--- | :---: | :---: | :---:
+BG3 Tileset | 19 | 19 | 19
+BG3 Palette | 0 | A | 14
+Palette Animation | N/A | C | B
+Header Animation | 9 | 9 | 9
+BG Scrolling Rate | 0 | 0 | 0, 3
+
+Additional Notes: Constant and outgoing snowstorms are compatible ONLY with Level Mode F, incoming snowstorm is ONLY compatible with Level Mode 8 (_might_ work with F though)
 
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Strings-for-GoldenEgg#layer-3-backgrounds)
 ***
