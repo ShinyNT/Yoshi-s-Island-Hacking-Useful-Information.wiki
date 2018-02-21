@@ -7,7 +7,7 @@ This page will help you to check which settings are needed to make layer 3 work 
 
 ## Layer 3 Backgrounds
 
-This type of layer 3 is commonly used for complement the Layer 2 background, but it can also be used to generate some miscellaneous effects (like water or mist, for example)
+This type of layer 3 is commonly used for complement the [Layer 2 Background](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG2-Settings-for-GoldenEgg), but it can also be used to generate some miscellaneous effects (like water or mist, for example)
 
 ### Water of Pond
 
