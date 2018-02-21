@@ -422,9 +422,40 @@ BG Scrolling Rate | 3, 12 | 0, 6 | 0 | 0, 3, 6
 
 There are sprites that uses layer 3 to show its graphics
 
-### Spinning Logs (Spite 39) and Water Platform Ghost (Sprite 57)
+### Layer 3 Tileset 2, aka BG3 Objects 1 (Several Sprites)
 
-![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/39spinninglogs.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/57waterplatformghost.png?raw=true)
+Seetings | Value(s) | Value(s) | Value(s) | Value(s) | Value(s) | Value(s)
+--- | :---: | :---: | :---: | :---: | :---: | :---:
+BG3 Palette | 0 | 3 | 4 | C | 12 | 30
+Sprites | 10, 3D, 90, A5, D6, DB, 193 | 3F | 73 | 36, 3D, A5 | 3D | DB, 193
+
+**Sprite 10**: Big Sewer Ghost ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/10cagedghost.PNG?raw=true)
+
+**Sprite 36**: Falling down Wall ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/36fallingdownwall1.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/36fallingdownwall2.png?raw=true)
+
+**Sprite 3D**: Seesaw ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/3Dseesaw.png?raw=true)
+
+**Sprite 3F**: Slime (not Salvo) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/3Fslime.png?raw=true)
+
+**Sprite 73**: ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/73redballon.PNG?raw=true)
+
+**NOTE:** Use with Spriteset 30, INCOMPATIBLE with BG2 Tilesets 5, F, 16 and 1C.
+
+**Sprite 90**: Dangling Ghost ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/90danglingghost.PNG?raw=true)
+
+**Sprite A5**: Gargantua Blargg (X=1), Nep-Enut (X=0) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/A5gargantuablargg.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/A5nep-enut.PNG?raw=true)
+
+**Sprite D6**: Platform Ghost ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/D6platformghost.png?raw=true)
+
+**Sprite DB**: Soft Thing ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/DBsoftthing.png?raw=true)
+
+**Sprite 193**: Long Sewer Ghost ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/193longsewerghost.png)
+
+[_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
+***
+### BG3 Objects 2: Spinning Platform (Spite 39) and Water Platform Ghost (Sprite 57)
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/39spinningplatform.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/57waterplatformghost.png?raw=true)
 
 Setting | Sprite 39 | Sprite 57
 --- | :---: | :---:
@@ -436,7 +467,7 @@ Additional Notes: Sprite 39 is only compatible in Level Modes 1, 5, 6, 7 and B
 
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
 ***
-### Wooden Planks and Log (Sprites 50, 51, 5E and 5F)
+### BG3 Objects 3: Wooden Planks and Log (Sprites 50, 51, 5E and 5F)
 
 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/50board.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/51largelog.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/5E5Fplanks.png?raw=true)
 
@@ -463,9 +494,8 @@ Additional Notes: _Might_ work in Level Modes 1, 7 and B, but the original game 
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
 ***
 
-# ![](https://cdn.discordapp.com/emojis/233309406643748864.png?v=1) THIS IS STILL WIP PLEASE UNDERSTAND ![](https://cdn.discordapp.com/emojis/233309406643748864.png?v=1)
-[back to top (editing)](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg/_edit#layer-3-settings)
-
 ## Misc. Information
 
 Unused Layer 3 Palettes: 10, 20, 2A, 36, 37-3F
+
+(TO DO: Add gif to Cross Section Cover (add pink palette too), Snowstorm, Goonies, Kamek's Magic Shower, Falling Down Wall, Dangling Ghost, Spinning Platform and Water Platform Ghost)
