@@ -1,5 +1,7 @@
 # Layer 2 Background Settings
 
+This page will help you to check which settings are needed to make layer 2 (Backgrounds) work properly in your level.
+
 ### Cave Waterfall
 
 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG2/bg00_pals2021.png)
