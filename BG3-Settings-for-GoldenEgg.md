@@ -3,7 +3,7 @@
 This page will help you to check which settings are needed to make layer 3 work properly in your level. There are two types of layer 3 used in the game: for backgrounds and for sprites.
 
 * [Layer 3 Backgrounds](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
-* Layer 3 Sprites
+* [Layer 3 Sprites](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-sprites)
 
 ## Layer 3 Backgrounds
 
@@ -59,7 +59,7 @@ BG3 Tileset | C
 BG3 Palette | C
 Palette Animation | 2, 13, 14
 
-Additional Notes: ONLY works on Level Mode 6 (_might_ work on F though, need testing)
+Additional Notes: ONLY works in Level Mode 6 (_might_ work on F though, need testing)
 
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
 ***
@@ -122,7 +122,7 @@ BG3 Palette | F (Blue), 2F (Green), 28 (Brown), 29 (Light Blue)
 Header Animation | 5
 BG Scrolling Rate | 3
 
-Additional Notes: ONLY works properly in Level Mode 0 and 5 (_might_ work with 1). Tileset 1D is the same as this but with higher tides, sadly it's unusable because there aren't proper settings to get it scroll correctly.
+Additional Notes: ONLY works in Level Mode 0 and 5 (_might_ work with 1). Tileset 1D is the same as this but with higher tides, sadly it's unusable because there aren't proper settings to get it scroll correctly.
 
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
 ***
@@ -197,7 +197,7 @@ BG3 Palette | 12
 Header Animation | A
 BG Scrolling Rate | 7 (_might_ work with 0)
 
-Additional Notes: ONLY works on Level Modes 7 and B
+Additional Notes: ONLY works in Level Modes 7 and B
 
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
 ***
@@ -227,7 +227,7 @@ BG3 Tileset | 1C | 1C | 1C | 1C
 BG3 Palette | 1 | 33 | 34 | 35
 BG Scrolling Rate | D, F, 14 | D, F, 14 | D, F, 14 | D, F, 14 
 
-Additional Notes: ONLY works on Level Mode E. Depending which BG1 and BG2 are you using, the intensity of the darkness _could_ change (and yes, palettes 1 and 35 are slighty different). Use with Back Area Color 0.
+Additional Notes: ONLY works in Level Mode E. Depending which BG1 and BG2 are you using, the intensity of the darkness _could_ change (and yes, palettes 1 and 35 are slighty different). Use with Back Area Color 0.
 
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
 ***
@@ -256,7 +256,7 @@ BG3 Palette | 19
 Header Animation | F
 BG Scrolling Rate | 1
 
-Additional Notes: ONLY works on Level Mode 5. Used to complement [Smiley Mountains](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG2-Settings-for-GoldenEgg#smiley-mountains) BG2 in the original game.
+Additional Notes: ONLY works in Level Mode 5. Used to complement [Smiley Mountains](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG2-Settings-for-GoldenEgg#smiley-mountains) BG2 in the original game.
 
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
 ***
@@ -311,10 +311,161 @@ BG3 Tileset | 24
 BG3 Palette | 1E
 BG Scrolling Rate | 0
 
-Additional Notes: ONLY works properly in Level Mode 0 (_might_ work with B)
+Additional Notes: ONLY works in Level Mode 0 (_might_ work with B)
+
+[_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
+***
+### Boss' Room
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/25bossroom.png?raw=true)
+
+Setting | Value(s)
+--- | :---:
+BG3 Tileset | 25
+BG3 Palette | 1F
+Palette Animation | F
+Header Animation | Any with BG3:None
+BG Scrolling Rate | C, E
+
+[_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
+***
+### Pop
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/26pop.gif?raw=true)
+
+Setting | Value(s)
+--- | :---:
+BG3 Tileset | 26
+BG3 Palette | B
+Palette Animation | F
+Header Animation | 4
+BG Scrolling Rate | E, F
+
+Additional Notes: Used to represent the "pop!" effects in Bigger Boo and Marching Milde boss battles, only compatible with that.
+
+[_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
+***
+### Forest
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/27forest.png?raw=true)
+
+Setting | Value(s)
+--- | :---:
+BG3 Tileset | 27
+BG3 Palette | 7 (Green), 24 (Autumn)
+BG Scrolling Rate | 9
+
+Additional Notes: ONLY works in Level Modes 0 and B
+
+[_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
+***
+### White Stars
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/28whitestars.png?raw=true)
+
+Setting | Value(s)
+--- | :---:
+BG3 Tileset | 28
+BG3 Palette | B
+BG Scrolling Rate | 0
+
+Additional Notes: ONLY works in Level Modes 0, 7 and B
+
+[_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
+***
+### Clouds
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/292B2Eclouds.png?raw=true)
+
+Setting | Value(s) | (*)
+--- | :---: | :---:
+BG3 Tileset | 29, 2B | 2E
+BG3 Palette | 21 (Pink), 22 (Blue) | 21 (Pink), 22 (Blue)
+Header Animation | Any with BG3:None | Any with BG3:None
+BG Scrolling Rate | E, F | 13
+
+Additional Notes: Tileset 29 has smallers clouds, tileset 2B has bigger clouds. Tileset 2E is used for clouds being **in front** of Layer 1 (used in some Sky levels in the original game), this one ONLY works in Level Mode 7
+
+[_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
+***
+### Giant Moon
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/2Agiantmoon.png?raw=true)
+
+Setting | Value(s)
+--- | :---:
+BG3 Tileset | 2A
+BG3 Palette | 18
+Header Animation | F (Optional)
+BG Scrolling Rate | 0, A
+
+Additional Notes: If you scroll above the moon you should use Header Animation, otherwise glitched graphics will show.
+
+[_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
+***
+### Mist
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/2C2Dmist.png?raw=true)
+
+Setting | _Wavy Mist_ | _Moving Mist_ | _Incoming Moving Orange Mist_ | _Moving Orange Mist_
+--- | :---: | :---: | :---: | :---:
+BG3 Tileset | 2C | 2B | 2B | 2B
+BG3 Palette | 2B | 2B | 2C | 2D
+Palette Animation | N/A | N/A | 11, 12 | N/A
+BG Scrolling Rate | 3, 12 | 0, 6 | 0 | 0, 3, 6
+**Level Mode** | 6, F | F | 8 | F
+
+[_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
+***
+
+## Layer 3 Sprites
+
+There are sprites that uses layer 3 to show its graphics
+
+### Spinning Logs (Spite 39) and Water Platform Ghost (Sprite 57)
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/39spinninglogs.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/57waterplatformghost.png?raw=true)
+
+Setting | Sprite 39 | Sprite 57
+--- | :---: | :---:
+BG3 Tileset | 5 | 5
+BG3 Palette | 0 | 5
+Header Animation | N/A | 0
+
+Additional Notes: Sprite 39 is only compatible in Level Modes 1, 5, 6, 7 and B
+
+[_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
+***
+### Wooden Planks and Log (Sprites 50, 51, 5E and 5F)
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/50board.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/51largelog.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/5E5Fplanks.png?raw=true)
+
+Setting | Value(s)
+--- | :---:
+BG3 Tileset | 6
+BG3 Palette | 0
+
+[_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
+***
+### Chasing Chomp (Sprite 154)
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/Sprites/154sharkchomp.png?raw=true)
+
+Setting | Value(s)
+--- | :---:
+BG3 Tileset | 16
+BG3 Palette | E
+Header Animation | Any with BG3:None
+Level Mode | 5(*)
+
+Additional Notes: _Might_ work in Level Modes 1, 7 and B, but the original game only uses them in 5
 
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
 ***
 
 # ![](https://cdn.discordapp.com/emojis/233309406643748864.png?v=1) THIS IS STILL WIP PLEASE UNDERSTAND ![](https://cdn.discordapp.com/emojis/233309406643748864.png?v=1)
 [back to top (editing)](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg/_edit#layer-3-settings)
+
+## Misc. Information
+
+Unused Layer 3 Palettes: 10, 20, 2A, 36, 37-3F
