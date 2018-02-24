@@ -409,7 +409,7 @@ Additional Notes: If you scroll above the moon you should use Header Animation, 
 
 Setting | _Wavy Mist_ | _Moving Mist_ | _Incoming Moving Orange Mist_ | _Moving Orange Mist_
 --- | :---: | :---: | :---: | :---:
-BG3 Tileset | 2C | 2B | 2B | 2B
+BG3 Tileset | 2C | 2D | 2D | 2D
 BG3 Palette | 2B | 2B | 2C | 2D
 Palette Animation | N/A | N/A | 11, 12 | N/A
 BG Scrolling Rate | 3, 12 | 0, 6 | 0 | 0, 3, 6
