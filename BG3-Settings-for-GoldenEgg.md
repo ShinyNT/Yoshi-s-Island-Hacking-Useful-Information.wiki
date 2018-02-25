@@ -39,7 +39,8 @@ Additional Notes: recommended Vertical and Horizontal BG3 scrolling rates below 
 ***
 ### Cross Section Cover
 
-![](https://camo.githubusercontent.com/bd1c28d43fa4392a63cb3f1991dbb79c4c006382/687474703a2f2f692e696d6775722e636f6d2f414870666f34792e706e67) ![](https://camo.githubusercontent.com/436b584de264a28b4dc78dcd77426b7c3cf6f486/687474703a2f2f692e696d6775722e636f6d2f4d7348326d76332e706e67)
+![](https://camo.githubusercontent.com/bd1c28d43fa4392a63cb3f1991dbb79c4c006382/687474703a2f2f692e696d6775722e636f6d2f414870666f34792e706e67) ![](https://camo.githubusercontent.com/436b584de264a28b4dc78dcd77426b7c3cf6f486/687474703a2f2f692e696d6775722e636f6d2f4d7348326d76332e706e67)                                                                                                          
+               ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/0Acrosspink1.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/0Acrosspink2.png?raw=true)
 
 Setting | Value(s)
 --- | :---:
