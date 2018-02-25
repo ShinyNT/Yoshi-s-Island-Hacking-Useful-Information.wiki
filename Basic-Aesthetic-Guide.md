@@ -64,3 +64,9 @@ Similar is the case of the [Pond BG2](https://github.com/ShinyNinetalesTM/Yoshi-
 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/pond.png?raw=true)
 
 The posibilities are very varied and almost every combinations works fine, there's actually only a few limits for mixing layers, so... use your imagination!
+
+Here are another examples, taken from already existing Yi hacks:
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/yoshi%20castle%20escape000.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/yoshi%20castle%20escape001.png?raw=true)                                                                         
+                 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/yoshi%20yoshi000.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/new%20yoshi%20island001.png?raw=true)                                                                         
+                 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/new%20yoshi%20island002.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/new%20yoshi%20island003.png?raw=true)
