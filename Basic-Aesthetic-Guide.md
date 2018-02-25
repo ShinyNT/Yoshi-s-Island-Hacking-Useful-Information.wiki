@@ -1,5 +1,3 @@
-# ![](https://cdn.discordapp.com/emojis/233309406643748864.png?v=1) THIS IS STILL WIP ![](https://cdn.discordapp.com/emojis/233309406643748864.png?v=1)
-
 One of the recurrent "issues" in YI Hacking is that people is always a bit undecided at the moment they choose the tilesets of their levels. The classic question is "should I follow the original game aesthetic or try to make a new one?" Probably you've had this question when you started a level.
 
 ## Making aesthetics looks different
@@ -59,4 +57,8 @@ When used with the correct settings, you can use them for make a cool dark effec
 
 As you can see, it works with just a gradient as long as with a BG3 complement.
 
-# ![](https://cdn.discordapp.com/emojis/233309406643748864.png?v=1) THIS IS STILL WIP ![](https://cdn.discordapp.com/emojis/233309406643748864.png?v=1)
+Similar is the case of the [Pond BG2](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG2/bg02full.png?raw=true), where we only saw its lower part in the original game. Take a look:
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/pond.png?raw=true)
+
+The posibilities are very varied and almost every combinations works fine, there's actually only a few limits for mixing layers, so... use your imagination!
