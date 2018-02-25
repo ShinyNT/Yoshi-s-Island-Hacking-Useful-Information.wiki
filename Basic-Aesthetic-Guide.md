@@ -48,4 +48,15 @@ This is a much better look for a spooky garden, isn't it? Let's finish this with
 
 Our Spooky Garden is finished! As you can see I added the [Wavy Mist effect](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#mist) and it complements the level very well.
 
+You can always take advantage of the unused content also to make cool aesthetic effects.
+
+For example, did you know that the Eerie Cave background [has some trees in the top](https://tcrf.net/images/5/55/SMW2TreeLine.png) never seen in the original game?
+
+When used with the correct settings, you can use them for make a cool dark effect, even if it's a bit minimalistic:
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/trees1.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/trees2.png?raw=true)                                                                         
+                 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/trees3.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/trees4.png?raw=true)
+
+As you can see, it works with just a gradient as long as with a BG3 complement.
+
 # ![](https://cdn.discordapp.com/emojis/233309406643748864.png?v=1) THIS IS STILL WIP ![](https://cdn.discordapp.com/emojis/233309406643748864.png?v=1)
