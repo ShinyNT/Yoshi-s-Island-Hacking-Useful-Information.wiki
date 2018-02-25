@@ -13,7 +13,7 @@ This is the classic look of an X-4 level. But that means I should use an aesthet
 
 Well, let's try changing the background and the layer 3.
 
-So... hmm, since the fortress layout is apparently made of wood, could I do a dock-like aesthetic? Let's try it!
+So... hmm, since the fortress bricks are apparently made of wood, could I do a dock-like aesthetic? Let's try it!
 
 First, I'm changing the background to another that fits my intention so I choose [the Outside Waterfalls background](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG2-Settings-for-GoldenEgg#waterfall)... but hey, aren't docks located in water? Let's add the [Layer 3 water!](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#water)
 
@@ -21,6 +21,31 @@ After changing/putting the appropriate settings the result was...
 
 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/dock.png?raw=true)
 
-...a dock-like aesthetic! It wasn't that hard, right? Looks unique and it's better than the classic fortress.
+...a dock-like aesthetic! It wasn't that hard, right? Looks completely different and it's better than the classic fortress.
+
+Let's pick another example, a classic Flower Garden level:
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/flowergarden.png?raw=true)
+
+Flower garden levels were always "happy" levels in its enviroment. But that actually does mean flower garden levels must be always "happy"? Why can't we make it... creepy, for example? Let's try it:
+
+First of all, I'm removing that happy Layer 3 (the tulips on the front of the level) and find a darker palette for the ground... (you can easily look what palettes fits the BG1 Tileset you're using, because you can see it instantly, different is the case of backgrounds and layer 3 that doesn't show up in Golden Egg) So, I find out that palettes E and 1D makes the flower garden be less colorful and less happy, any of both could work. We also may change the Back Area color, I'll use E. I'm going to change the background to another that looks more fitting, uh? maybe [the unused forest background could fit?](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG2-Settings-for-GoldenEgg#forest). Let's see the result:
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/spookygarden1.png?raw=true)
+
+It's better, but that pinkish palette is not fitting so much, right?
+>Sadly, according to your BG2 Setting list, that pink palette is the only palette that works with that background
+
+Uh, not true _at all_. In my BG2 Setting list I put the palettes that _are supposed_ to be used with the backgrounds, not every palette that actually could work with them. So this is the tedious part, trying to find a palette that could fit the spooky atmosphere we try to get.
+
+In this case, we're lucky, because the first BG2 Palette (0), fits perfectly on our level! So we didn't need to test every single palette on our background... well, let's see:
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/spookygarden2.png?raw=true)
+
+This is a much better look for a spooky garden, isn't it? Let's finish this with changing the SpriteSet (for being able to add spooky sprites), changing the music (Before Boss or Fortress are spooky songs) and... maybe adding a cool Layer 3 effect, why not?
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/spookygarden3.png?raw=true)
+
+Our Spooky Garden is finished! As you can see I added the [Wavy Mist effect](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#mist) and it complements the level very well.
 
 # ![](https://cdn.discordapp.com/emojis/233309406643748864.png?v=1) THIS IS STILL WIP ![](https://cdn.discordapp.com/emojis/233309406643748864.png?v=1)
