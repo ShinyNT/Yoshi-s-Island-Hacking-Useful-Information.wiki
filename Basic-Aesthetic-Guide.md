@@ -1,6 +1,6 @@
 One of the recurrent "issues" in YI Hacking is choosing the tileset combination for a level. The classic question is "should I follow the original game aesthetic or try to make a new one?" Probably you've had this question when you started a level.
 
-## Changing the "theme" of the aesthetic
+### Changing the "theme" of the aesthetic
 
 Let's start with a classic fortress aesthetic:
 
@@ -46,7 +46,9 @@ This is a much better look for a spooky garden, isn't it? Let's finish this with
 
 Our Spooky Garden is finished! As you can see I added the [Wavy Mist effect](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#mist) and it complements the level very well.
 
-You can always take advantage of the unused content also to make cool aesthetic effects.
+### Taking advantage of the unused content
+
+Alternatively, you can use the unused content of the game to make cool aesthetic effects.
 
 For example, did you know that the Eerie Cave background [has some trees in the top](https://tcrf.net/images/5/55/SMW2TreeLine.png) never seen in the original game?
 
@@ -55,7 +57,7 @@ When used with the correct settings, you can use them for make a cool dark effec
 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/trees1.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/trees2.png?raw=true)                                                                         
                  ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/trees3.png?raw=true) ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/trees4.png?raw=true)
 
-As you can see, it works with just a gradient as long as with a BG3 complement.
+As you can see, it works well only with a gradient, as much as with a BG3 complement.
 
 Similar is the case of the [Pond BG2](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG2/bg02full.png?raw=true), where we only saw its lower part in the original game. Take a look:
 
