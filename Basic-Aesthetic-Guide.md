@@ -1,4 +1,4 @@
-One of the recurrent "issues" in YI Hacking is that people is always a bit undecided at the moment they choose the tilesets of their levels. The classic question is "should I follow the original game aesthetic or try to make a new one?" Probably you've had this question when you started a level.
+One of the recurrent "issues" in YI Hacking is choosing the tileset combination for a level. The classic question is "should I follow the original game aesthetic or try to make a new one?" Probably you've had this question when you started a level.
 
 ## Changing the "theme" of the aesthetic
 
@@ -25,7 +25,7 @@ Let's pick another example, a classic Flower Garden level:
 
 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/aesthetic/flowergarden.png?raw=true)
 
-Flower garden levels were always "happy" levels in its enviroment. But that actually does mean flower garden levels must be always "happy" levels? Why can't we make it... creepy, for example? Let's try it:
+Flower garden levels were always "happy" levels in its enviroment. But that actually does mean flower garden levels must be always "happy" levels? Why can't we make it... spooky, for example? Let's try it:
 
 First of all, I'm removing that happy Layer 3 (the tulips on the front of the level) and find a darker palette for the ground... (you can easily look what palettes fits the BG1 Tileset you're using, because you can see it instantly, different is the case of backgrounds and layer 3 that doesn't show up in Golden Egg) So, I find out that palettes E and 1D makes the flower garden be less colorful and less happy, any of both could work. We also may change the Back Area color, I'll use E. I'm going to change the background to another that looks more fitting, uh? maybe [the unused forest background could fit?](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG2-Settings-for-GoldenEgg#forest). Let's see the result:
 
