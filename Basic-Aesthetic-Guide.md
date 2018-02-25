@@ -1,6 +1,6 @@
 One of the recurrent "issues" in YI Hacking is that people is always a bit undecided at the moment they choose the tilesets of their levels. The classic question is "should I follow the original game aesthetic or try to make a new one?" Probably you've had this question when you started a level.
 
-## Making aesthetics looks different
+## Changing the "theme" of the aesthetic
 
 Let's start with a classic fortress aesthetic:
 
