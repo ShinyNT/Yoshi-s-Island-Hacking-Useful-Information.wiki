@@ -2,6 +2,8 @@
 
 This page will help you to check which settings are needed to make layer 2 (Backgrounds) work properly in your level.
 
+_**NOTE:** The palette values listed are the ones **are supposed** to be used with the background, so keep in mind there may be other palette values that could work._
+
 ### Cave Waterfall
 
 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG2/bg00_pals2021.png)
