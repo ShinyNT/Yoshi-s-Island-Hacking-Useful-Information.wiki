@@ -9,6 +9,8 @@ This page will help you to check which settings are needed to make layer 3 work 
 
 This type of layer 3 is commonly used for complement the [Layer 2 Background](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG2-Settings-for-GoldenEgg), but it can also be used to generate some miscellaneous effects (like water or mist, for example)
 
+_**NOTE:** The palette values listed are the ones **are supposed** to be used with the background, so keep in mind there may be other palette values that could work._
+
 ### Water of Pond
 
 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/01waterofpond.png?raw=true)
@@ -422,6 +424,8 @@ BG Scrolling Rate | 3, 12 | 0, 6 | 0 | 0, 3, 6
 ## Layer 3 Sprites
 
 There are sprites that uses layer 3 to show its graphics
+
+_**NOTE:** The palette values listed are the ones **are supposed** to be used with the background, so keep in mind there may be other palette values that could work._
 
 ### Layer 3 Tileset 2, aka BG3 Objects 1 (Several Sprites)
 
