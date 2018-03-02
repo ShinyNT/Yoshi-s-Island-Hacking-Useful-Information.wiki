@@ -79,6 +79,19 @@ BG Scrolling Rate | 0, 9
 
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
 ***
+### Sky and Mountains
+
+![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/0Fskymountains.png?raw=true)
+
+Setting | Value(s)
+--- | :---:
+BG3 Tileset | F
+BG3 Palette | 9
+Header Animation | Any with BG3:None
+BG Scrolling Rate | 10, 11
+
+[_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
+***
 ### Sky Clouds
 
 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/10skyclouds.png?raw=true)
