@@ -401,7 +401,7 @@ BG3 Palette | 21 (Pink), 22 (Blue) | 21 (Pink), 22 (Blue)
 Header Animation | Any with BG3:None | Any with BG3:None
 BG Scrolling Rate | E, F | 13
 
-Additional Notes: Tileset 29 has smallers clouds, tileset 2B has bigger clouds. Tileset 2E is used for clouds being **in front** of Layer 1 (used in some Sky levels in the original game), this one ONLY works in Level Mode 7
+Additional Notes: Tileset 29 has smaller clouds, tileset 2B has bigger clouds. Tileset 2E is used for clouds being **in front** of Layer 1 (used in some Sky levels in the original game), this one ONLY works in Level Mode 7
 
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
 ***
