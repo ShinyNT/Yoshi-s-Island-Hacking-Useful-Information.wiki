@@ -390,7 +390,7 @@ Additional Notes: ONLY works in Level Modes 0, 7 and B
 ***
 ### Clouds
 
-# STILL WIP, these clouds tilesets acts very weird on different level modes so I'm still figuring how they actually work
+## Note: STILL WIP, these clouds tilesets acts very weird on different level modes so I'm still figuring how they actually work
 
 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/292B2Eclouds.png?raw=true)
 
