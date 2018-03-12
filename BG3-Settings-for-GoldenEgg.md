@@ -353,7 +353,6 @@ Setting | Value(s)
 --- | :---:
 BG3 Tileset | 26
 BG3 Palette | B
-Palette Animation | F
 Header Animation | 4
 BG Scrolling Rate | E, F
 
@@ -390,6 +389,8 @@ Additional Notes: ONLY works in Level Modes 0, 7 and B
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
 ***
 ### Clouds
+
+# STILL WIP, these clouds tilesets acts very weird on different level modes so I'm still figuring how they actually work
 
 ![](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/blob/master/YIBG3/292B2Eclouds.png?raw=true)
 
@@ -516,4 +517,4 @@ Additional Notes: _Might_ work in Level Modes 1, 7 and B, but the original game 
 
 Unused Layer 3 Palettes: 10, 20, 2A, 36, 37-3F
 
-(TO DO: Add gif to Cross Section Cover (add pink palette too), Snowstorm, Goonies, Kamek's Magic Shower, Falling Down Wall, Dangling Ghost, Spinning Platform and Water Platform Ghost)
+(TO DO: Add gifs to: Cross Section Cover , Snowstorm, Goonies, Kamek's Magic Shower, Falling Down Wall and Water Platform Ghost)
