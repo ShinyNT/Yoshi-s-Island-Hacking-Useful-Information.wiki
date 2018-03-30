@@ -1,10 +1,12 @@
+# THIS IS STILL WIP 
+
 # GoldenEgg Functions and Features
 
 This article is about all GoldenEgg functions and features and how to use them. In the case you don't know, this article is about [GoldenEgg v0.005](https://www.smwcentral.net/?p=section&a=details&id=4645) which is the latest version released.
 
 ### Content:
 
-* [Menu Bar](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/_new#menu-bar)
+* [Menu Bar](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/GoldenEgg-Functions-and-Features#menu-bar)
 * Icon Bar
 
 ## Menu Bar
@@ -29,4 +31,4 @@ Loading any level will unlock the rest of the GoldenEgg functions, so they're us
 
 In this case I choose level 0B which is 2-3: What's Gusty Taste Like?
 
-### THIS IS STILL WIP 
+# THIS IS STILL WIP 
