@@ -1,3 +1,5 @@
+(Just for documenting purposes)
+
 ### Fatal:
 * When you have 2 or more levels opened and go to ***File -> Close ROM*** the program will crash
 
