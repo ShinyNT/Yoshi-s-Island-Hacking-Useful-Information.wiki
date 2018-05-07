@@ -15,3 +15,4 @@
 ### Missing core functions:
 * You can't use mouse scroll wheel
 * Copy/Pasting is absent
+* You won't be advertised if an object is out of level boundaries (which makes the level unreadable)
