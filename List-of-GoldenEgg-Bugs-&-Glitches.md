@@ -18,4 +18,4 @@
 * You can't use mouse scroll wheel
 * You won't be advertised if an object is out of level boundaries (which makes the level unreadable)
 * Clipboard is absent (for copy/paste options between levels)
-* You won't be advertised if you have changes without saving when exit the program
+* You won't be advertised if you have changes without saving when you exit the program
