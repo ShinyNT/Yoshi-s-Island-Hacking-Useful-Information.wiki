@@ -153,7 +153,7 @@ BG3 Palette | 8
 Header Animation | Any with BG3:None
 BG Scrolling Rate | 6
 
-Additional Notes: The level SHOULDN'T be able to scroll horizontally when you use this because weird graphical glitches happen (and they always end with Yoshi being killed on invisible lava)
+Additional Notes: The level SHOULDN'T be able to scroll vertically when you use this because weird graphical glitches happen (and they always end with Yoshi being killed on invisible lava)
 
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
 ***
