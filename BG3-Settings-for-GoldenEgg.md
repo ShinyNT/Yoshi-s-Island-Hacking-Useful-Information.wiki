@@ -327,7 +327,7 @@ BG3 Tileset | 24
 BG3 Palette | 1E
 BG Scrolling Rate | 0
 
-Additional Notes: ONLY works in Level Mode 0 (_might_ work with B). It's also incompatible with level intro cutscene.
+Additional Notes: Works best in Level Mode 0 (_might_ work with B), though works in level modes 05 and 06 but it prevents BG2 to appear. It's also incompatible with level intro cutscene.
 
 [_Back to top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG3-Settings-for-GoldenEgg#layer-3-backgrounds)
 ***
