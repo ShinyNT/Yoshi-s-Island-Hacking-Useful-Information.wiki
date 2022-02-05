@@ -46,6 +46,7 @@ BG2 Palette | 2
 
 Setting | Value(s)
 --- | :---:
+BG2 Tileset | 3
 ***BG1 Tileset*** | ***3***
 ***BG1 Palette*** | ***3***
 
