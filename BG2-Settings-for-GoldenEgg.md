@@ -47,7 +47,7 @@ BG2 Palette | 2
 Setting | Value(s)
 --- | :---:
 BG2 Tileset | 3
-***BG1 Palette*** | ***3***
+***BG1 Tileset*** | ***3***
 ***BG1 Palette*** | ***3***
 
 This is the only background that requires a specific BG1 tileset and BG1 palette.
