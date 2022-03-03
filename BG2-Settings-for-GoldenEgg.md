@@ -61,7 +61,9 @@ This is the only background that requires a specific BG1 tileset and BG1 palette
 Setting | Value(s)
 --- | :---:
 BG2 Tileset | 4
-BG2 Palette | 3, 4, 25, 26
+BG2 Palette | 4, 11, 25, 26
+
+Note: Palette 3 is identical to Palette 11
 
 [_Back to Top_](https://github.com/ShinyNinetalesTM/Yoshi-s-Island-Hacking-Useful-Information/wiki/BG2-Settings-for-GoldenEgg#layer-2-background-settings)
 ***
